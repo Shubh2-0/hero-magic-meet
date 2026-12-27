@@ -50,7 +50,7 @@ The extension icon is a white four-point star on an orange → violet gradient d
 5. Click the extension icon (or the ✦ button on Meet) and pick **📖 Guide** to see every gesture.
 
 ```bash
-git clone https://github.com/Subh2-0/hero-magic-meet.git
+git clone https://github.com/Shubh2-0/hero-magic-meet.git
 ```
 
 ## 🎮 How to use
@@ -131,7 +131,7 @@ Built by **Shubham Bhati** — feedback, bug reports and collaboration are welco
 |---|---|
 | 🌐 Portfolio | [shubhambhati.is-a.dev](https://shubhambhati.is-a.dev) |
 | 💼 LinkedIn | [linkedin.com/in/bhatishubham](https://www.linkedin.com/in/bhatishubham) |
-| 🐙 GitHub | [github.com/Subh2-0](https://github.com/Subh2-0) |
+| 🐙 GitHub | [github.com/Shubh2-0](https://github.com/Shubh2-0) |
 | ✉️ Email | [shubhambhati226@gmail.com](mailto:shubhambhati226@gmail.com) |
 | 💬 WhatsApp | [+91 62321 33187](https://wa.me/916232133187) |
 
