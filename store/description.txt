@@ -1,0 +1,36 @@
+Turn your camera into a superhero stage. Hero Magic adds cinematic, gesture-controlled effects to your video calls — vanish in a cloud of dust, open a ring of sparks, fire an energy beam and more, just by moving your hand. Works on Google Meet. Everything runs privately on your own computer.
+
+WHY YOU'LL LOVE IT
+• Make meetings, classes and streams fun and memorable
+• No clicking — just make a gesture and the effect plays
+• Smooth, real-time effects that run locally on your device
+• Private by design: your video is never uploaded, recorded or shared
+
+POWERS & GESTURES
+• Dust Snap — touch your thumb to a finger and flick it open (acting a snap works too). You crumble into drifting dust and vanish. Repeat to reappear.
+• Spark Portal — show a peace sign and hold still for about a second. A spinning ring of sparks opens and swallows you.
+• Repulsor Beam — hold up an open palm. A glowing energy beam fires from your hand.
+• Mystic Shield — raise three fingers. A golden rune circle with rotating rings follows your hand.
+• Optic Blast — press a finger beside your eye. Red beams shoot from both eyes; turn your head to aim.
+
+MORE FEATURES
+• Built-in Guide page that explains every gesture and effect
+• Practice page with a live gesture meter, so you can try everything before a call
+• Keyboard shortcuts (Alt+Shift+1 to 5) and a floating button on the Meet screen
+• Turn individual effects on or off, and adjust effect speed
+• Automatic background learning — no setup needed (or capture the empty room in 5 seconds)
+
+HOW TO USE
+1. Open Google Meet and allow your camera. Reload the tab once after installing.
+2. Click the Hero Magic icon and open the Guide to see each gesture.
+3. Make a gesture, press a shortcut, or tap a power in the panel.
+
+TIPS
+Use even front lighting, keep your hand about an arm's length from the camera and hold gestures steady for about a second. Not sure a gesture is detected? Open the Practice page to see a live meter.
+
+PRIVACY
+All AI models and code are bundled inside the extension. It makes no network requests, collects no data, and needs no account. It only runs on meet.google.com and stores just your preferences.
+
+Hero Magic is an independent project and is not affiliated with or endorsed by Google. All effect names and visuals are original.
+
+Questions or ideas? https://github.com/Shubh2-0/hero-magic-meet
