@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hero Magic — Practice</title>
+<link rel="stylesheet" href="practice.css">
+</head>
+<body>
+<main>
+  <div class="stage">
+    <canvas id="out"></canvas>
+    <div id="meter"><div id="meterFill"></div><span id="meterLabel">No hand</span></div>
+    <div id="toast"></div>
+    <div id="loading">Starting camera…</div>
+  </div>
+  <aside>
+    <h1>✦ Hero Magic <small>practice · <a href="../guide/guide.html" style="color:#ff9d4a">guide</a></small></h1>
+    <p id="status">Loading…</p>
+    <div class="btns">
+      <button data-p="snap">🫰 Dust Snap</button>
+      <button data-p="portal">🌀 Spark Portal</button>
+      <button data-p="beam">💥 Repulsor Beam</button>
+      <button data-p="optic">👁️ Optic Blast</button>
+      <button data-p="shield">🔯 Mystic Shield</button>
+    </div>
+    <button id="cap" class="wide">Capture empty background (5s)</button>
+    <p class="tip"><b>First:</b> step out of frame for the 5s capture (or just stay in view a while — the extension also learns the background automatically from the parts of the room you don't cover).</p>
+    <ul>
+      <li><b>Dust Snap</b> — touch your thumb to a finger, then flick it open. A real snap isn't needed — just act it. Again to come back.</li>
+      <li><b>Spark Portal</b> — peace sign ✌ held still ~1s. Again to return.</li>
+      <li><b>Optic Blast</b> — press a finger on the side of your eye (like a visor button), hold ½s. Red beams fire from both eyes; turn your head to aim them.</li>
+      <li><b>Mystic Shield</b> — three fingers up (index, middle, ring), hold still ~1s. The rune circle follows your hand.</li>
+      <li><b>Repulsor Beam</b> — open palm held still ~1s, pointed at the camera edge.</li>
+    </ul>
+    <label><input type="checkbox" id="gest" checked> Gesture control</label>
+    <label>Speed <input type="range" id="speed" min="0.4" max="2.5" step="0.1" value="1"></label>
+    <pre id="log"></pre>
+  </aside>
+</main>
+<script src="../vendor/mediapipe/wasm/vision_wasm_internal.js"></script>
+<script src="../vendor/mediapipe/vision_bundle.js"></script>
+<script src="../src/engine.js"></script>
+<script src="practice.js"></script>
+</body>
+</html>

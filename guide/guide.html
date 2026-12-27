@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hero Magic — Guide</title>
+<link rel="stylesheet" href="guide.css">
+</head>
+<body>
+<header class="hero">
+  <img src="../icons/128.png" alt="Hero Magic icon" width="72" height="72">
+  <div>
+    <h1>Hero Magic <span>for Google Meet</span></h1>
+    <p>Marvel-inspired hand-gesture superpowers for your camera. Everything runs on your computer — nothing is uploaded.</p>
+  </div>
+</header>
+
+<main>
+  <section>
+    <h2>Quick start</h2>
+    <ol>
+      <li>Open <b>Google Meet</b> and allow the camera. If Meet was already open, <b>reload the tab once</b>.</li>
+      <li>Click the <b>✦</b> button on the left of the Meet screen, or the extension icon, to see all powers.</li>
+      <li>Make a gesture in front of the camera — or press a shortcut / button to test.</li>
+      <li>Not sure about a gesture? Open the <a href="../practice/practice.html">Practice page</a>: a live meter shows how close you are to triggering it.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Gestures &amp; powers</h2>
+    <p class="note">Hold gestures need your hand <b>fairly still</b> for the time shown. After a power fires there is a short cooldown so it can’t trigger twice by accident.</p>
+    <div class="grid">
+      <article class="card">
+        <div class="ico">🫰</div>
+        <h3>Dust Snap</h3>
+        <p class="gesture"><b>Gesture:</b> touch your thumb to a finger, then flick the fingers open — like a snap. A real snap isn’t needed; acting it works.</p>
+        <p>You break apart into drifting dust and disappear. Do the gesture again to reassemble.</p>
+        <p class="keys">Shortcut <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>1</kbd></p>
+      </article>
+      <article class="card">
+        <div class="ico">🌀</div>
+        <h3>Spark Portal</h3>
+        <p class="gesture"><b>Gesture:</b> peace sign ✌ (index + middle up, others folded). Hold still ≈ 1 s.</p>
+        <p>A spinning ring of orange sparks opens on you and swallows you. Repeat to step back out.</p>
+        <p class="keys">Shortcut <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>2</kbd></p>
+      </article>
+      <article class="card">
+        <div class="ico">💥</div>
+        <h3>Repulsor Beam</h3>
+        <p class="gesture"><b>Gesture:</b> open palm facing the camera, all five fingers out. Hold still ≈ 1 s.</p>
+        <p>A glowing energy beam fires from your palm in the direction your hand points, with a bright flare and sparks.</p>
+        <p class="keys">Shortcut <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>3</kbd></p>
+      </article>
+      <article class="card">
+        <div class="ico">🔯</div>
+        <h3>Mystic Shield</h3>
+        <p class="gesture"><b>Gesture:</b> three fingers up (index, middle, ring), pinky and thumb folded. Hold still ≈ 1 s.</p>
+        <p>A golden rune circle with rotating rings and stars appears on your palm and follows your hand for a few seconds.</p>
+        <p class="keys">Shortcut <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>4</kbd></p>
+      </article>
+      <article class="card">
+        <div class="ico">👁️</div>
+        <h3>Optic Blast</h3>
+        <p class="gesture"><b>Gesture:</b> press your index finger against the side of your eye (like a visor button). Hold ≈ ½ s.</p>
+        <p>Red beams fire from both eyes. Turn your head to aim them; look straight at the camera for a glowing starburst.</p>
+        <p class="keys">Shortcut <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>5</kbd></p>
+      </article>
+      <article class="card">
+        <div class="ico">🖼️</div>
+        <h3>Capture background</h3>
+        <p class="gesture"><b>Action:</b> button in the popup / ✦ panel, or shortcut.</p>
+        <p>Step out of frame for 5 seconds so the empty room is saved. Optional — the extension also learns the background by itself from everything you don’t cover.</p>
+        <p class="keys">Shortcut <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>B</kbd></p>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <h2>Controls in the popup</h2>
+    <ul>
+      <li><b>Master switch</b> — turns the effects on/off (applies the next time the camera starts).</li>
+      <li><b>Per-power switches &amp; “Try” buttons</b> — disable a power so its gesture never fires, or test it instantly.</li>
+      <li><b>Gesture control</b> — off = powers only fire from buttons and shortcuts.</li>
+      <li><b>Effect speed</b> — slow-motion drama (0.4×) up to a quick flash (2.5×).</li>
+      <li><b>Floating button</b> — show or hide the ✦ button on Meet.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Tips for the best result</h2>
+    <ul>
+      <li>Good, even front lighting and a steady camera make the vanish effects look far cleaner.</li>
+      <li>Keep your hand in the frame, roughly an arm’s length from the camera, palm clearly visible.</li>
+      <li>For vanish effects, let the extension see the empty room once (step out for the 5-second capture).</li>
+      <li>Wearing glasses or rubbing your eye can look like Optic Blast — turn that power off in the popup if it misfires.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Troubleshooting</h2>
+    <dl>
+      <dt>Nothing happens in Meet</dt><dd>Reload the Meet tab once after installing or updating, then re-join or toggle your camera.</dd>
+      <dt>Popup says “Loading AI models…”</dt><dd>The models (~12&nbsp;MB) load the first time the camera starts; give it a few seconds.</dd>
+      <dt>Choppy video</dt><dd>Close heavy tabs. The extension automatically picks GPU or CPU, whichever is faster on your computer.</dd>
+      <dt>A gesture triggers by accident or not at all</dt><dd>Use the Practice page meter to see what is detected, hold your hand steadier, or disable that power.</dd>
+    </dl>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Developer &amp; contact</h2>
+    <p>Built by <b>Shubham Bhati</b>. Feedback, bugs and collaboration are welcome.</p>
+    <div class="links">
+      <a href="https://github.com/Subh2-0" target="_blank" rel="noopener">GitHub · Subh2-0</a>
+      <a href="https://www.linkedin.com/in/bhatishubham" target="_blank" rel="noopener">LinkedIn · bhatishubham</a>
+      <a href="https://shubhambhati.is-a.dev" target="_blank" rel="noopener">Portfolio · shubhambhati.is-a.dev</a>
+      <a href="mailto:shubhambhati226@gmail.com">Email · shubhambhati226@gmail.com</a>
+      <a href="https://wa.me/916232133187" target="_blank" rel="noopener">WhatsApp · +91 62321 33187</a>
+    </div>
+  </section>
+</main>
+<footer>Hero Magic is an independent, Marvel-inspired project — not affiliated with or endorsed by Marvel or Google. Effects use original names and visuals.</footer>
+</body>
+</html>

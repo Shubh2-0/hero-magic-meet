@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hero Magic</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><span class="logo">✦</span><div><h1>Hero Magic</h1><p>Marvel Magic for Meet</p></div></div>
+    <label class="switch" title="Turn the camera effects on or off (applies to the next camera start)">
+      <input type="checkbox" id="master"><span></span>
+    </label>
+  </header>
+
+  <div id="status" class="status">Checking…</div>
+
+  <section id="powers"></section>
+
+  <button id="guideBtn" class="wide">📖 Guide — what each gesture does</button>
+  <button id="capture" class="wide">Capture empty background (5s)</button>
+
+  <section class="opts">
+    <label class="row"><span>Gesture control</span><label class="switch sm"><input type="checkbox" id="gestures"><span></span></label></label>
+    <label class="row"><span>Floating button on Meet</span><label class="switch sm"><input type="checkbox" id="showButton"><span></span></label></label>
+    <label class="row col"><span>Effect speed <b id="speedVal">1.0×</b></span><input type="range" id="speed" min="0.4" max="2.5" step="0.1"></label>
+  </section>
+
+  <footer>
+    <a id="practice" href="#">Practice</a>
+    <a id="guide" href="#">📖 Guide</a>
+    <span>Alt+Shift+1-5 · B = capture</span>
+  </footer>
+  <script src="popup.js"></script>
+</body>
+</html>

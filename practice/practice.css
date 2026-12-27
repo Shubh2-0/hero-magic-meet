@@ -1,0 +1,23 @@
+*{box-sizing:border-box}
+body{margin:0;background:#0b0b11;color:#ececf3;font:14px system-ui,sans-serif}
+main{display:flex;gap:20px;padding:20px;max-width:1300px;margin:0 auto}
+.stage{position:relative;flex:1;background:#000;border-radius:14px;overflow:hidden;align-self:flex-start;min-height:300px}
+canvas{display:block;width:100%;height:auto;transform:scaleX(-1)}
+#meter{position:absolute;left:12px;bottom:12px;width:220px;height:26px;border-radius:999px;background:rgba(0,0,0,.55);overflow:hidden}
+#meterFill{position:absolute;inset:0 auto 0 0;width:0;background:linear-gradient(90deg,#ff8a1f,#e23a3a)}
+#meterLabel{position:absolute;inset:0;display:grid;place-items:center;font-weight:600;font-size:12px}
+#toast{position:absolute;top:14px;left:50%;transform:translateX(-50%);padding:6px 16px;border-radius:999px;background:rgba(20,20,28,.9);font-weight:600;opacity:0;transition:.25s}
+#toast.show{opacity:1}
+#loading{position:absolute;inset:0;display:grid;place-items:center;background:#000;color:#8b8ba3}
+aside{width:320px}
+h1{font-size:18px;margin:0 0 6px}h1 small{color:#8b8ba3;font-weight:400}
+#status{color:#a9a9c0;margin:4px 0 12px}
+.btns{display:grid;gap:8px;margin-bottom:8px}
+button{font:inherit;color:inherit;padding:10px;border-radius:10px;border:1px solid #33334a;background:#1b1b2b;cursor:pointer;text-align:left;font-weight:600}
+button:hover{background:#27273d}
+.wide{width:100%;margin:6px 0 10px}
+.tip{color:#9a9ab3;font-size:12px;line-height:1.45}
+ul{padding-left:18px;color:#c4c4d6;line-height:1.5;font-size:13px}
+label{display:flex;align-items:center;gap:8px;margin:8px 0}
+input[type=range]{flex:1;accent-color:#ff8a1f}
+pre{color:#ff9d6a;font-size:12px;white-space:pre-wrap;word-break:break-word}
