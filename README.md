@@ -17,6 +17,19 @@ Vanish in a cloud of dust, open a spark portal, fire a repulsor beam, raise a my
 
 ---
 
+## 🖼️ Preview
+
+<p align="center">
+  <img src="store/promo-small.png" alt="Hero Magic promo tile" width="440">
+</p>
+
+<p align="center">
+  <img src="store/screenshot-1-guide.png" alt="Built-in guide: every gesture and what it does" width="48%">
+  <img src="store/screenshot-2-gestures.png" alt="Gesture cards: Dust Snap, Spark Portal, Repulsor Beam, Mystic Shield, Optic Blast" width="48%">
+</p>
+
+<sub>Screens above show the extension's built-in Guide page. Effects themselves play live on your camera.</sub>
+
 ## ✨ Features
 
 | | Power | Hand gesture | What happens | Shortcut |
