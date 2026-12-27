@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Hero Magic for Meet",
-  "version": "0.1.0",
-  "description": "Hand-gesture superpowers for your Google Meet camera: Dust Snap, Spark Portal and Repulsor Beam. Everything runs locally.",
+  "name": "Hero Magic: Gesture Effects for Video Calls",
+  "version": "1.0.0",
+  "description": "Superhero-style hand-gesture effects for your camera: dust vanish, spark portal, energy beam, rune shield and optic blast. 100% local.",
   "icons": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" },
   "permissions": ["storage", "activeTab"],
   "host_permissions": ["https://meet.google.com/*"],

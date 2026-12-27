@@ -102,7 +102,7 @@
     fab.className = 'fab'; fab.textContent = '✦'; fab.title = 'Hero Magic';
     panel = document.createElement('div');
     panel.className = 'panel';
-    const h = document.createElement('h4'); h.textContent = 'Marvel Magic'; panel.appendChild(h);
+    const h = document.createElement('h4'); h.textContent = 'Hero Powers'; panel.appendChild(h);
     const mk = (label, sub, fn) => {
       const b = document.createElement('button');
       b.textContent = label;
