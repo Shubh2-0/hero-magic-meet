@@ -13,6 +13,8 @@ Vanish in a cloud of dust, open a spark portal, fire a repulsor beam, raise a my
 ![Privacy](https://img.shields.io/badge/Privacy-100%25%20local-2ea44f)
 ![License](https://img.shields.io/badge/License-MIT-blue)
 
+<a href="https://chromewebstore.google.com/detail/aipdmgeliadjjcegabgeidilmlkngejd"><img src="https://img.shields.io/badge/Add%20to%20Chrome-Install%20from%20Chrome%20Web%20Store-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Install from the Chrome Web Store"></a>
+
 </div>
 
 ---
@@ -54,7 +56,11 @@ The extension icon is a white four-point star on an orange → violet gradient d
 
 <p align="center"><img src="icons/48.png" alt="48px icon"> &nbsp; <img src="icons/128.png" alt="128px icon" width="96"></p>
 
-## 🚀 Install (Load unpacked)
+## 🚀 Install
+
+**Easiest:** [Install Hero Magic from the Chrome Web Store](https://chromewebstore.google.com/detail/aipdmgeliadjjcegabgeidilmlkngejd) — one click, then open Google Meet.
+
+**From source (Load unpacked):**
 
 1. Download or clone this repository.
 2. Open `chrome://extensions` and switch on **Developer mode**.
